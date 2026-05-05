@@ -1,0 +1,12 @@
+{
+  "2026-05-05": {
+    "eur_max_simul": 6,
+    "eur_skip_limit": 0,
+    "eur_skip_funds": 0,
+    "eur_skip_error": 0,
+    "usdc_max_simul": 1,
+    "usdc_skip_limit": 0,
+    "usdc_skip_funds": 0,
+    "usdc_skip_error": 0
+  }
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "id": "PARTIUSDT_1777664070",
+    "symbol": "PARTIUSDT",
+    "asset": "PARTI",
+    "quantity": 7042.0,
+    "entry_price": 0.04162525,
+    "exit_price": 0.0448,
+    "invested_usdt": 293.12501050000003,
+    "exit_value_usdt": 315.48,
+    "pnl_pct": 7.63,
+    "pnl_usdt": 22.36,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-03 08:28:00",
+    "order": null,
+    "slippage": {}
+  },
+  {
+    "id": "DUSDT_1777797124",
+    "symbol": "DUSDT",
+    "asset": "D",
+    "quantity": 23432.0,
+    "entry_price": 0.01250533,
+    "exit_price": 0.013056,
+    "invested_usdt": 293.02489256,
+    "exit_value_usdt": 305.93,
+    "pnl_pct": 4.4,
+    "pnl_usdt": 12.9,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-03 08:57:55",
+    "order": {
+      "order_id": "2259691171846574290",
+      "filled_qty": 23432.0,
+      "filled_quote": 305.92848492,
+      "avg_price": 0.013056,
+      "status": "FILLED",
+      "method": "CONVERT"
+    },
+    "slippage": {
+      "best_bid": 0.01316,
+      "expected_avg": 0.0131522427,
+      "actual_avg": 0.013056,
+      "slippage_vs_best": 0.7903,
+      "slippage_vs_expected": 0.7318,
+      "book_levels_used": 2
+    }
+  },
+  {
+    "id": "PIXELUSDT_1777714017",
+    "symbol": "PIXELUSDT",
+    "asset": "PIXEL",
+    "quantity": 37245.0,
+    "entry_price": 0.00786951,
+    "exit_price": 0.00793,
+    "invested_usdt": 293.09989995,
+    "exit_value_usdt": 295.35,
+    "exit_value_eur": 250.78,
+    "pnl_pct": 0.77,
+    "pnl_usdt": 2.25,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-03 09:06:45",
+    "order": {
+      "order_id": "2259695724512022874",
+      "filled_qty": 37245.0,
+      "filled_quote": 250.78083164,
+      "avg_price": 0.00673328,
+      "status": "FILLED",
+      "method": "CONVERT",
+      "to_asset": "EUR"
+    },
+    "slippage": {
+      "best_bid": 0.00792,
+      "expected_avg": 0.00792,
+      "actual_usdt": 0.00793,
+      "slippage_vs_best": -0.1263,
+      "book_levels_used": 1
+    }
+  },
+  {
+    "id": "DGBUSDT_1777662604",
+    "symbol": "DGBUSDT",
+    "asset": "DGB",
+    "quantity": 157095.0,
+    "entry_price": 0.00373277,
+    "exit_price": 0.00387,
+    "invested_usdt": 586.39950315,
+    "invested_eur": 500.34,
+    "exit_value_usdt": 607.96,
+    "exit_value_eur": 514.39,
+    "pnl_pct": 3.68,
+    "pnl_usdt": 21.56,
+    "pnl_eur": 14.05,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-03 13:28:28",
+    "order": {
+      "order_id": "2259830612254797627",
+      "filled_qty": 157094.99999999002,
+      "filled_quote": 514.39234985,
+      "avg_price": 0.00327102,
+      "status": "FILLED",
+      "method": "CONVERT",
+      "to_asset": "EUR"
+    },
+    "slippage": {
+      "best_bid": 0.00387,
+      "expected_avg": 0.00387,
+      "actual_usdt": 0.00387,
+      "slippage_vs_best": 0.0,
+      "book_levels_used": 1
+    }
+  },
+  {
+    "id": "VICUSDT_1777679577",
+    "symbol": "VICUSDT",
+    "asset": "VIC",
+    "quantity": 6354.0,
+    "entry_price": 0.04611268,
+    "exit_price": 0.047,
+    "invested_usdt": 292.99996872,
+    "invested_eur": 250.0,
+    "exit_value_usdt": 298.64,
+    "exit_value_eur": 253.31,
+    "pnl_pct": 1.92,
+    "pnl_usdt": 5.64,
+    "pnl_eur": 3.31,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-03 14:42:16",
+    "order": {
+      "order_id": "2259868648485330054",
+      "filled_qty": 6354.0,
+      "filled_quote": 253.30630039,
+      "avg_price": 0.0397866,
+      "status": "FILLED",
+      "method": "CONVERT",
+      "to_asset": "EUR"
+    },
+    "slippage": {
+      "best_bid": 0.0469,
+      "expected_avg": 0.0469,
+      "actual_usdt": 0.047,
+      "slippage_vs_best": -0.2132,
+      "book_levels_used": 1
+    }
+  },
+  {
+    "id": "DGBUSDT_1777662691",
+    "symbol": "DGBUSDT",
+    "asset": "DGB",
+    "quantity": 153575.0,
+    "entry_price": 0.00381833,
+    "exit_price": 0.00386,
+    "invested_usdt": 586.40002975,
+    "invested_eur": 500.34,
+    "exit_value_usdt": 592.8,
+    "exit_value_eur": 500.02,
+    "pnl_pct": 1.09,
+    "pnl_usdt": 6.4,
+    "pnl_eur": -0.32,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-04 02:42:53",
+    "order": {
+      "order_id": "2260240042897199314",
+      "filled_qty": 153575.0,
+      "filled_quote": 500.02184282999997,
+      "avg_price": 0.00325532,
+      "status": "FILLED",
+      "method": "CONVERT",
+      "to_asset": "EUR"
+    },
+    "slippage": {
+      "best_bid": 0.00385,
+      "expected_avg": 0.00385,
+      "actual_usdt": 0.00386,
+      "slippage_vs_best": -0.2597,
+      "book_levels_used": 1
+    }
+  },
+  {
+    "id": "DGBUSDT_1777671819",
+    "symbol": "DGBUSDT",
+    "asset": "DGB",
+    "quantity": 152642.0,
+    "entry_price": 0.00383938,
+    "exit_price": 0.00389,
+    "invested_usdt": 586.05064196,
+    "invested_eur": 500.04,
+    "exit_value_usdt": 593.78,
+    "exit_value_eur": 502.39,
+    "pnl_pct": 1.32,
+    "pnl_usdt": 7.73,
+    "pnl_eur": 2.35,
+    "exit_reason": "MANUAL",
+    "exit_time": "2026-05-05 01:43:05",
+    "order": {
+      "order_id": "2260951401150714657",
+      "filled_qty": 152641.99999999,
+      "filled_quote": 502.38632384999994,
+      "avg_price": 0.00328899,
+      "status": "FILLED",
+      "method": "CONVERT",
+      "to_asset": "EUR"
+    },
+    "slippage": {
+      "best_bid": 0.00388,
+      "expected_avg": 0.0038717688,
+      "actual_usdt": 0.00389,
+      "slippage_vs_best": -0.2577,
+      "book_levels_used": 2
+    }
+  }
+]

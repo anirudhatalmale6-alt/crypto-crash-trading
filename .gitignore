@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+*.db-shm
+*.db-wal
+crypto-trading-system.tar.gz
